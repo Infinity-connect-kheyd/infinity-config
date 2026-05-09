@@ -1,0 +1,26 @@
+{
+  "app_name": "Infinity Connect",
+  "update_link": "https://github.com/Infinity-connect-kheyd/infinity-config/raw/main/config.json",
+  "servers": [
+    {
+      "name": "Angola Server 01",
+      "ip": "1.1.1.1", 
+      "port": "80",
+      "category": "Premium"
+    }
+  ],
+  "networks": [
+    {
+      "name": "UNITEL REDES SOCIAIS",
+      "payload": "GET / HTTP/1.1[crlf]Host: v.whatsapp.net[crlf]Connection: Keep-Alive[crlf][crlf]",
+      "sni": "v.whatsapp.net",
+      "port": "443"
+    },
+    {
+      "name": "AFRICELL FREE",
+      "payload": "GET / HTTP/1.1[crlf]Host: www.africell.ao[crlf]Connection: Keep-Alive[crlf][crlf]",
+      "sni": "www.africell.ao",
+      "port": "443"
+    }
+  ]
+}
